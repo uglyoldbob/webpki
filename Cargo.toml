@@ -81,6 +81,7 @@ std = ["alloc", "pki-types/std"]
 [dependencies]
 aws-lc-rs = { version = "1.14", optional = true, default-features = false }
 pki-types = { package = "rustls-pki-types", version = "1.12", default-features = false }
+log = "0.4.27"
 ring = { version = "0.17", default-features = false, optional = true }
 untrusted = "0.9"
 
